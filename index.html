@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Katha Clips — Creative Studio | Cinematic Visual Storytelling</title>
+    <meta
+      name="description"
+      content="Katha Clips is an independent creative studio specializing in cinematic promotional videos, motion design, and AI-assisted visual storytelling for brands."
+    />
+    <meta name="theme-color" content="#111319" />
+    <meta property="og:title" content="Katha Clips — Creative Visuals. Meaningful Stories." />
+    <meta
+      property="og:description"
+      content="We transform brands, products, and ideas into compelling visual experiences through creative direction, motion design, and AI-assisted production."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Katha Clips — Creative Studio" />
+    <meta
+      name="twitter:description"
+      content="Cinematic promotional videos, motion design, and AI-assisted visual storytelling for brands."
+    />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="preload" href="/fonts/Runethia.otf" as="font" type="font/opentype" crossorigin />
+    <script>
+      if (localStorage.getItem("katha-theme") === "light") {
+        document.documentElement.classList.remove("dark");
+      } else {
+        document.documentElement.classList.add("dark");
+      }
+    </script>
+  </head>
+  <body class="antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
